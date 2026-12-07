@@ -7,7 +7,7 @@ Weisi Liu, University of Missouri
 
 # Overview
 
-Machine learning courses usually teach students to build models, but rarely to judge whether a model can be trusted. In this workshop, groups run a "model clinic" in a prepared Google Colab notebook, where each "patient" is a model with a planted problem such as overfitting or data leakage. Learners work out what is wrong from the evidence and test fixes one at a time. At the end, they compare their diagnosis with one from an AI assistant. This kind of diagnosis is a routine part of data science work, and CS2023 lists model evaluation as core content (Joint Task Force on Computing Curricula, 2024).
+Machine learning courses teach concepts such as overfitting and data leakage, but students rarely get to apply them to a model that has actually gone wrong. In this workshop, groups run a "model clinic" in a prepared Google Colab notebook, where each "patient" is a model with a planted problem such as overfitting or data leakage. Learners work out what is wrong from the evidence and test fixes one at a time. At the end, they compare their diagnosis with one from an AI assistant. This kind of diagnosis is a routine part of data science work, and CS2023 lists model evaluation as core content (Joint Task Force on Computing Curricula, 2024).
 
 # Learners
 

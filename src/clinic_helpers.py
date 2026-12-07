@@ -154,7 +154,7 @@ BRIEFS = {
         "patient with you, step by step."),
     1: ("A new analyst built a model for {setting} in one afternoon. Validation accuracy is "
         "**{val_acc:.0%}**. The manager wants to deploy it on Monday. "
-        "**Should we trust this model? If not, what should change?**"),
+        "**Is this model ready to deploy? If not, what should change?**"),
     2: ("The team's model for {setting} reports **{val_acc:.0%} validation accuracy**, and the team "
         "is ready to celebrate. The business cares about each {unit} that {positive}. "
         "A **missed case** means {miss_desc}. A **false alarm** means {alarm_desc}. "
