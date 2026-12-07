@@ -1,13 +1,6 @@
----
-title: "Model Clinic: Diagnosing and Improving Machine Learning Models"
-subtitle: "Educator's Guide · Working draft, December 6, 2026"
-author: "Weisi Liu"
-lang: en-US
----
-
 # Title and author
 
-**Model Clinic: Diagnosing and Improving Machine Learning Models**
+**Model Clinic: Diagnosing and Improving Machine Learning Models**  
 A two-hour, hands-on workshop for upper-level undergraduates in machine learning or predictive analytics.
 
 Author: Weisi Liu, University of Missouri
