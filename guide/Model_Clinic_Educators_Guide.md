@@ -7,7 +7,7 @@ Weisi Liu, University of Missouri
 
 # Overview
 
-Machine learning courses usually teach students to build models, but rarely to judge whether a model can be trusted. In this workshop, groups run a "model clinic" in a prepared Google Colab notebook. Each "patient" is a model with a planted problem: overfitting, data leakage, or class imbalance judged with the wrong metric. Learners read the evidence, weigh possible causes, test one change at a time, choose a version that fits the scenario, and check an AI assistant's diagnosis against their own evidence. This kind of diagnosis is everyday work in industry and research, and CS2023 lists model evaluation as core content (Joint Task Force on Computing Curricula, 2024).
+Machine learning courses usually teach students to build models, but rarely to judge whether a model can be trusted. In this workshop, groups run a "model clinic" in a prepared Google Colab notebook. Each "patient" is a model with a planted problem, such as overfitting or data leakage. Learners work out what is wrong from the evidence and test fixes one at a time. At the end, they check an AI assistant's diagnosis against their own. This kind of diagnosis is everyday work in industry and research, and CS2023 lists model evaluation as core content (Joint Task Force on Computing Curricula, 2024).
 
 # Learners
 
@@ -52,7 +52,7 @@ By the end of the workshop, learners will be able to:
 
 # Technology and preparation
 
-**Learners need:** a laptop or Chromebook with internet (phones are too small), and a Google account for **Google Colab** (free, nothing to install, runs on CPU in seconds). **Gemini in Colab** is used in Part 4; availability depends on campus account settings.
+**Learners need:** a laptop or Chromebook with internet. Phones are too small. They also need a Google account for **Google Colab**, which is free and needs no installation. **Gemini in Colab** is used in Part 4; availability depends on campus account settings.
 
 **Starting point:** the [Model Clinic notebook](https://colab.research.google.com/github/weisi2580/model-clinic/blob/main/notebooks/Model_Clinic.ipynb). It contains the case briefs, tools, hints, Clinic Log, and AI activity. All data is synthetic and generated inside the notebook.
 
@@ -133,7 +133,7 @@ Facilitators should steer learners from debugging toward reading the evidence, a
 [The sample](https://github.com/weisi2580/model-clinic/blob/main/notebooks/Model_Clinic_Sample_Credit_Default.ipynb) is a fully run notebook with a completed Clinic Log for the Credit default scenario, written by the author.
 
 - **Objective 1:** the log identifies `collections_contacts` (importance 0.82) as leakage, since collections calls happen only after missed payments. Dropping it lowers validation accuracy from 0.981 to 0.811.
-- **Objective 2:** the log explains why 96% accuracy is misleading when 5% of applicants default, compares four experiments, and chooses threshold 0.15, which doubles the defaulters caught (20 → 40 of 60). It rejects a lower threshold that would catch 3 more defaulters but flag 39 more qualified applicants.
+- **Objective 2:** the log explains why 96% accuracy is misleading when only 5% of applicants default. After four experiments, it chooses threshold 0.15, which doubles the defaulters caught (20 → 40 of 60). It rejects a lower threshold that would catch 3 more defaulters but flag 39 more qualified applicants.
 - **Objective 3:** the AI critique will be added with a real Gemini response *(in development)*.
 
 # Adaptation notes

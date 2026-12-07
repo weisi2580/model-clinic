@@ -33,7 +33,7 @@ ANSWER = "*Your answer:*  \n"
 md("""
 # Model Clinic: Diagnosing and Improving Machine Learning Models
 
-In this workshop your group runs a **model clinic**. Each "patient" is a trained machine learning model with something wrong. Your group's job is to **find the evidence, name the most likely cause, test one treatment at a time, and make a decision you can defend.**
+In this workshop your group runs a **model clinic**. Each "patient" is a trained machine learning model with something wrong. Your group's job is to **find out what is wrong and fix it.** Back every claim with evidence from the notebook.
 
 **Before you start**
 

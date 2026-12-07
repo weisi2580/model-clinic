@@ -1,6 +1,6 @@
 # Model Clinic: Diagnosing and Improving Machine Learning Models
 
-A two-hour, hands-on workshop for upper-level undergraduates in machine learning or predictive analytics. Groups act as a "model clinic": they diagnose trained models with planted problems (overfitting, data leakage, and class imbalance judged with the wrong metric), test one change at a time, choose a model version by weighing what a missed case and a false alarm each mean, and check an AI assistant's diagnosis against their own evidence.
+A two-hour, hands-on workshop for upper-level undergraduates in machine learning or predictive analytics. Groups act as a "model clinic." Each "patient" is a trained model with a planted problem, such as overfitting or data leakage. Learners work out what is wrong from the evidence and test fixes one at a time. At the end, they check an AI assistant's diagnosis against their own.
 
 **Working draft, December 2026.**
 
