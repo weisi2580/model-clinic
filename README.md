@@ -22,4 +22,4 @@ A two-hour, hands-on workshop for upper-level undergraduates in machine learning
 
 ## License
 
-Weisi Liu, *Model Clinic*. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party tools (Google Colab, Gemini, Python libraries) are under their own terms.
+Weisi Liu, *Model Clinic*. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party tools are under their own terms.

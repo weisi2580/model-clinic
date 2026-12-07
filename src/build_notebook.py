@@ -209,7 +209,12 @@ Your group has now committed to its own diagnosis of Case 2. Next, ask an AI ass
 3. Paste or summarize the AI's answer in the first cell below.
 4. Complete the critique.
 
-> **Prepared prompt:** You are reviewing the Case 2 binary classification model in this notebook. Using only the outputs already shown in this notebook, (1) state the most likely problem with the original model, (2) recommend one change, and (3) list the specific numbers from the outputs that support each claim. If something cannot be determined from these outputs, say so.
+> **Prepared prompt:** You are reviewing the Case 2 binary classification model in this notebook. Use only the outputs already shown in this notebook.
+> 1. What is the most likely problem with the original model?
+> 2. What one change do you recommend?
+> 3. Which numbers from the outputs support each claim?
+>
+> If the outputs cannot answer a question, say so.
 
 *The data is synthetic, so no personal information is shared with the AI tool.*
 """)
@@ -222,7 +227,7 @@ md("""
 | | | |
 | | | |
 
-1. What did the AI get right? What did it miss, overstate, or claim without evidence? Did it consider what the errors mean in this scenario?
+1. What did the AI get right? What did it miss? Did it claim anything without evidence? Did it consider what the errors mean in this scenario?
 
 2. Would you change your Case 2 decision? Why or why not?
 """, key="log_ai")
@@ -232,7 +237,7 @@ md(ANSWER, key="log_ai_answer")
 md("""
 ## Part 5 · Debrief and individual exit ticket (about 15 minutes)
 
-**Debrief (whole class).** Groups that chose different scenarios compare: Did the same problem look the same in churn, credit, and fraud? Did you choose the same threshold or weighting? Why or why not?
+**Debrief (whole class).** Groups that chose different scenarios compare: Did the same problem look the same in every scenario? Did you choose the same threshold or weighting? Why or why not?
 
 **Exit ticket (on your own, about 5 minutes).** A model predicts which factory machines will fail next week.
 

@@ -154,7 +154,7 @@ BRIEFS = {
         "patient with you, step by step."),
     1: ("A new analyst built a model for {setting} in one afternoon. Validation accuracy is "
         "**{val_acc:.0%}**. The manager wants to deploy it on Monday. "
-        "**Should we trust this model? If not, why not, and what should change?**"),
+        "**Should we trust this model? If not, what should change?**"),
     2: ("The team's model for {setting} reports **{val_acc:.0%} validation accuracy**, and the team "
         "is ready to celebrate. The business cares about each {unit} that {positive}. "
         "A **missed case** means {miss_desc}. A **false alarm** means {alarm_desc}. "
@@ -265,7 +265,7 @@ def open_case(number):
     _say(f"### {case.cfg['title']}\n**Scenario:** {SCENARIO}. Each row is one {sc['unit']}; "
          f"the target is 1 if the {sc['unit']} {sc['positive']}.\n\n"
          + BRIEFS[number].format(val_acc=val_acc, **sc))
-    _say(f"*Data: {len(case.X_train):,} training rows, {len(case.X_val):,} validation rows. "
+    _say(f"*Data: {len(case.X_train):,} training rows and {len(case.X_val):,} validation rows. "
          f"A test set of {len(case.X_test):,} rows is locked away until you make a final decision.*")
     return case
 
@@ -381,7 +381,7 @@ def feature_importance(case, top=10):
     ax.set_xlim(0, s.max() * 1.18)
     plt.show()
     ranked = s.sort_values(ascending=False)
-    _caption("Horizontal bars, longest first, showing " + kind + ": "
+    _caption("Bars sorted from longest to shortest. " + kind.capitalize() + ": "
              + ", ".join(f"{k} {v:.2f}" for k, v in ranked.items()) + ".")
 
 
@@ -455,12 +455,12 @@ def final_test(case, change=None, value=None):
     m.fit(case.X_train[feats], case.y_train)
     pred = _predict(m, case.X_test[feats], thr)
     r = _metrics(case.y_test, pred)
-    msg = (f"Test set ({len(case.y_test):,} rows), version '{change} = {value}' "
-           if change else f"Test set ({len(case.y_test):,} rows), original model ")
-    msg += f": accuracy {r['accuracy']:.3f}, precision {r['precision']:.3f}, recall {r['recall']:.3f}, F1 {r['f1']:.3f}"
     missed, alarms = _errors(case.y_test, pred)
-    msg += f"; missed {missed} of {int(case.y_test.sum())} actual positives, {alarms} false alarms"
-    print(msg + ".")
+    version = f"{change} = {value}" if change else "original model"
+    print(f"Test set ({len(case.y_test):,} rows), version: {version}")
+    print(f"  Missed: {missed} of {int(case.y_test.sum())} actual positives")
+    print(f"  False alarms: {alarms}")
+    print(f"  Accuracy {r['accuracy']:.3f} | Precision {r['precision']:.3f} | Recall {r['recall']:.3f} | F1 {r['f1']:.3f}")
 
 
 HINTS = {
